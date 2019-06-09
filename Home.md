@@ -5,7 +5,17 @@ Publicat sota llicència [GNU General Public License v3.0](https://www.gnu.org/l
 ![License CC-BY-NC-ND](https://www.gnu.org/graphics/gplv3-127x51.png)
 ***
 Autors: Quim de Dalmases Juanet / Juanjo Díez Moya
+
+**Contribucions**
+
+| Contribucions             | Firma                 |
+| ------------------------- | --------------------- |
+| Investigació prèvia       | quimdalmases i jdiezm |
+| Redacció de les respostes | quimdalmases i jdiezm |
+| Desenvolupament de codi   | quimdalmases i jdiezm |
+
 ***
+
 ![Red Wine](https://i.imgur.com/Iwi7vYH.png)
 
 Fitxers font en python https://github.com/jjdiezm/Practica2
@@ -22,4 +32,6 @@ Fitxers font en python https://github.com/jjdiezm/Practica2
 - winequality-white.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality-white.csv)
 - winequality.names es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality.names)
 
- 
+## Dataset final:
+
+- dataset_final.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/dataset_final.csv)
