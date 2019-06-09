@@ -12,14 +12,14 @@ Fitxers font en python https://github.com/jjdiezm/Practica2
 
 ## Fitxers que integren la pràctica:
 
-- Prac2_quimdalmases_jdiezm.rmd
-- Prac2_quimdalmases_jdiezm.pdf
+- Prac2_quimdalmases_jdiezm.rmd es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/Prac2_quimdalmases_jdiezm.Rmd)
+- Prac2_quimdalmases_jdiezm.pdf es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/Prac2_quimdalmases_jdiezm.pdf)
 
 ## Fonts de dades:
 
-- wineQualityInfo.txt
-- winequality-red.csv
-- winequality-white.csv
-- winequality.names
+- wineQualityInfo.txt es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/wineQualityInfo.txt)
+- winequality-red.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality-red.csv)
+- winequality-white.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality-white.csv)
+- winequality.names es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality.names)
 
  
